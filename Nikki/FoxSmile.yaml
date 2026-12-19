@@ -168,6 +168,7 @@ rules:
   - RULE-SET,MyProxy_class,🚀 默认代理
   - RULE-SET,tmdb_domain,🚀 默认代理
   - RULE-SET,Bet_class,⚽️ Bet
+  - RULE-SET,Siri&Claude_class,🤖 AI
   - RULE-SET,openai_domain,🤖 openai
   - RULE-SET,gemini_domain,🤖 gemini
   - RULE-SET,ai_domain,🤖 AI
@@ -246,6 +247,7 @@ rule-providers:
   Bet_class: { <<: *class_yaml, url: "https://gh-proxy.com/raw.githubusercontent.com/NewHugo/OpenWrt/refs/heads/main/Openclash/Ruleset/Bet.yaml"}
   MyProxy_class: { <<: *class_yaml, url: "https://gh-proxy.com/raw.githubusercontent.com/NewHugo/OpenWrt/refs/heads/main/Openclash/Ruleset/MyProxy.yaml"}
   tmdb_domain: {  <<: *domain_mrs, url: "https://gh-proxy.com/raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/tmdb.mrs" }
+  Siri&Claude_class: {  <<: *class_text, url: "https://gist.githubusercontent.com/huanter233/95cf52347b06d179cb12ad6dd92d7c6a/raw/Siri&Claude.list" }
   openai_domain: {  <<: *domain_mrs, url: "https://gh-proxy.com/raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/openai.mrs" }
   gemini_domain: {  <<: *domain_mrs, url: "https://gh-proxy.com/raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/google-gemini.mrs" }
   ai_domain: {  <<: *domain_mrs, url: "https://gh-proxy.com/raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-ai-!cn.mrs" }
